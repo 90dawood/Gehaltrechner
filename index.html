@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style25.css">
+</head>
+<body>
+
+<div class="box">
+    <h2>Gehaltsrechner <br>(Brutto / Netto)</h2>
+    <input type="number" id="brutto" placeholder="Bruttogehalt (€) eingeben">
+    <select name="steuerklasse" id="steuerklasse">
+        <option value="1">Steuerklasse I</option>
+        <option value="2">Steuerklasse II</option>
+        <option value="3">Steuerklasse III</option>
+        <option value="4">Steuerklasse IV</option>
+        <option value="5">Steuerklasse V</option>
+    </select>
+
+    <select name="Kirche" id="kirche">
+        <option value="0" >Keine Kirchensteuer</option>
+        <option value="0.08" >8% Kirchensteuer</option>
+        <option value="0.09" >9% Kirchensteuer</option>
+
+    </select>
+    <button onclick="berechneGehalt()">Berechnen</button>
+    <div id="ergebnis"></div>
+</div>
+
+<div class="footer">
+    <p>Erstellt von Fatma Dawood | &copy; 2026</p>
+</div>
+    
+    <script src="script25.js"></script>
+
+</body>
+</html>
